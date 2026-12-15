@@ -23,6 +23,17 @@ namespace FCG.Editor
         [MenuItem("FCG/Export iOS Simulator")]
         public static void ExportSimulator() => Build(iOSSdkVersion.SimulatorSDK, "Builds/iOSSimulator");
 
+        [MenuItem("FCG/Build macOS")]
+        public static void BuildMac()
+        {
+            if (EditorUserBuildSettings.activeBuildTarget != BuildTarget.StandaloneOSX)
+                throw new InvalidOperationException("Switch to macOS in Build Profiles before building.");
+            var report = BuildPipeline.BuildPlayer(new[] { Scene }, "Builds/macOS/SkyRelay.app",
+                BuildTarget.StandaloneOSX, BuildOptions.None);
+            if (report.summary.result != BuildResult.Succeeded) throw new Exception("FCG macOS build: " + report.summary.result);
+            Debug.Log("FCG macOS build succeeded: " + report.summary.outputPath);
+        }
+
         static void Build(iOSSdkVersion sdk, string destination)
         {
             if (EditorUserBuildSettings.activeBuildTarget != BuildTarget.iOS)

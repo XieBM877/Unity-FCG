@@ -1,33 +1,50 @@
-# FCG · 云海信使 / Sky Relay
+# 云海信使 · Sky Relay 1.1
 
-这是独立的 Unity 6000.4.0f1 工程，使用原生 C# 和 uGUI，不需要 ROM 或模拟器。首款游戏有两关：风铃港、云顶航线。
+长鸣号在风暴中失联，三十六封信散落在浮岛上。信使阿桐从风铃港出发，一边替岛民送信，一边追查妈妈驾驶的邮船为什么偏离了航线。
 
-## 试玩
+独立 Unity 6000.4.0f1 工程。原生 C#、uGUI、离线单人横版闯关，不使用 ROM、模拟器内核或在线服务。
 
-1. 用 Unity Hub 打开本目录 `FCG`，选择菜单 `FCG > Open Sky Relay`，或打开 `Assets/Scenes/SkyRelay.unity`。
-2. 在 Game 视图选横屏比例，点击 Play。点击「开始游戏」或按 Enter。
-3. 向右穿越浮岛，收集晶石并避开巡逻机。经过橙色邮箱会激活关内复活点。在终点大邮箱旁落地即可通关，不要求集齐晶石。
+## 开始游戏
 
-| 操作 | 键盘 | 触控 |
+- 本机 macOS：双击 `Builds/macOS/SkyRelay.app`，按 Enter 阅读来信，再按 Enter 出发。
+- Unity：从 Unity Hub 打开 `FCG`，选 `FCG > Open Sky Relay` 或打开 `Assets/Scenes/SkyRelay.unity`，横屏 Game 视图按 Play。
+- iPhone 模拟器：打开已安装的 Sky Relay。鼠标可点击「自动巡航」，再专心用 A 跳跃。巡航不会替玩家跳过缺口。
+
+| 操作 | 键盘 | 触控或鼠标 |
 | --- | --- | --- |
-| 移动 | ← / → 或 A / D | 左侧方向键 |
-| 跳跃、二段跳 | 空格、↑ 或 K | 右侧 A，再按一次二段跳 |
+| 移动 | ← → 或 A / D | 左侧方向键 |
+| 跳跃、二段跳 | 空格、↑ 或 K | 点 A，松开后再点一次 |
+| 滑翔 | 持续按住跳跃键 | 按住 A 缓降，松开快速落下 |
 | 脉冲连发 | 按住 J | 按住 B |
-| 暂停、继续 | Esc 或 P | 右上角暂停、继续游戏 |
+| 自动巡航 | C | 屏幕下方按钮；再次点击或手动移动可取消 |
+| 暂停、继续 | Esc 或 P | 右上角暂停按钮 |
+| 重新出发 | 暂停页按 R | 暂停页「重新开始」，清除本关中继点 |
+| 确认、返回 | Enter、Esc | 黄色主按钮、对应返回键 |
+| 选关、读信 | Tab 打开地图，L 读信，左右翻页 | 航线图选站，进入「漂流信匣」 |
+| 音乐及音效 | M | 菜单右上角开关 |
 
-## iOS Simulator（Apple Silicon）
+## 航线与目标
 
-在 Unity 中切换到 iOS，选择 `FCG > Export iOS Simulator`。用 Xcode 打开 `Builds/iOSSimulator/Unity-iPhone.xcodeproj`，选择 `Unity-iPhone` scheme 和一个 iPhone 模拟器，按 `⌘R` 运行。该入口使用 ARM64 Simulator SDK，导出后恢复原 SDK 和架构设置，不覆盖真机工程。
+| 章节 | 四段邮路 | 玩法 |
+| --- | --- | --- |
+| 潮汐群岛 | 风铃港、云顶航线、弹簧果园、封港闸门 | 二段跳、滑翔、弹跳垫、闸蟹 |
+| 夜航群岛 | 月井街、玻璃栈道、雨线电台、铜耳钟楼 | 升降吊台、限时碎裂玻璃、哨机电球、铜耳鸮 |
+| 极光之北 | 雪松驿站、极光天梯、逆风浮标、长鸣归港 | 电刺、宽谷、组合机关、带护罩的引航鲸 |
 
-## iPhone 真机
+向右抵达大邮箱并着陆即可投递。第 4、8、12 站先要解除航道封锁：对准亮芯连发，看到红色预警线就准备起跳。蓝色护罩出现时优先躲避。巡航会在守关战停下脚步，持续连发，解除封锁后继续前进。
 
-本地导出位置：`Builds/iOS/Unity-iPhone.xcodeproj`。用 Xcode 打开，在 Unity-iPhone target 的 Signing & Capabilities 中选自己的 Team，必要时更换唯一 Bundle Identifier。选择已连接的 iPhone 后 Run。默认目标为 iOS 15.0 及以上，支持两个横屏方向。
+- 每 6 颗晶石激活 6 秒三向脉冲。漂流信补一颗心，每站 3 封。掉落后扣一颗心，返回最近的中继站。
+- 经过小邮箱会回满三颗心并在本地保存中继点、已收集的晶石、信件和已清除的巡逻机。中断或失败后可从中继重试；没有经过邮箱则从起点出发。
+- 每站三枚星章：完成投递、集齐本站三封信、全程无伤。投递成功才把信收入信匣，可以分次重玩补齐。补血不恢复无伤资格。
+- 通关第 12 站解锁主线结局。成功投递全部 36 封信再读结局，会收到特别回信。不必拿满星章。存档和静音信息保存在当前设备的 PlayerPrefs，三个平台不互通。
 
-重新导出：Unity 安装 iOS Build Support，切换 Build Profiles 到 iOS，然后选择 `FCG > Export iOS Device`。导出使用 DeviceSDK 和 IL2CPP。`Builds/` 是可重新生成的本地产物，修改游戏逻辑或资源应在 `Assets/` 下进行。
+## 构建与验证
 
-## 关卡与验证
+`Builds/` 是本机产物，不纳入 Git。切换 Unity Build Profiles 后使用对应菜单：
 
-- `Assets/SkyRelay/Levels/`：两份关卡 JSON，坐标原点在左上，Y 轴向下，单位为逻辑像素。最后一个平台是终点。
-- `Assets/SkyRelay/Art/`：像素图集和对应的帧位置。使用 Point 采样，关闭 mipmaps 和纹理压缩。
-- `Assets/SkyRelay/Code/`：关卡模拟、画面、输入和音效。
-- `FCG > Check routes`：以固定时间步模拟移动、跳跃及连发，验证两条路线可满血到达终点，并检查二段跳、复活点激活、坠落失败和通关后冻结。它不替代真机触控及性能测试。
+- macOS：`FCG > Build macOS`，输出 `Builds/macOS/SkyRelay.app`。
+- Apple Silicon 模拟器：切到 iOS，`FCG > Export iOS Simulator`。打开 `Builds/iOSSimulator/Unity-iPhone.xcodeproj`，选择 Unity-iPhone scheme 和 iPhone 模拟器，按 ⌘R。
+- iPhone 真机：`FCG > Export iOS Device`，打开 `Builds/iOS/Unity-iPhone.xcodeproj`。在 Signing & Capabilities 选择自己的 Team，必要时换成唯一的 Bundle Identifier，连接设备运行。目标 iOS 15.0 及以上，支持左右横屏。两个导出入口使用不同目录。
+- `FCG > Check routes`：使用 `Tools/RouteInputs.json` 中的按键记录，以每秒 120 个模拟步重放整段航线。检查全部 12 关无伤收信、守关战、26 个中继点序列化恢复、失败冻结、机关和结局条件，不修改玩家存档。每个字符持续 150 ms：J 按下跳跃，G 继续按住，点号松开；方向和脉冲由巡航提供。
+
+`Assets/SkyRelay/Levels/` 中每个 JSON 对应一站，包含来信、回执、三封漂流信、天气、平台、晶石、巡逻机和守关者；顺序在场景的 `SkyGame.routes` 中。改动中文文本或追加图形后在项目根运行 `python3 Tools/BuildArt.py`（macOS、Pillow），用已有图集上半部重建下半部的机关、守关者和所需字形。运行游戏不需要 Python。

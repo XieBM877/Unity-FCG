@@ -1,0 +1,52 @@
+{
+  "runs": [
+    {
+      "stage": "Windport",
+      "keys": "..J...JGGGG.......JGGGGG.......J.J..........JGGG...J..............JGGGGGG......"
+    },
+    {
+      "stage": "Cloudline",
+      "keys": "..J....J.....J......JGGG...JGGG..JGGG.....J.........J.....J........JGGG..J.......JGGGGG.J........JGGGGG......"
+    },
+    {
+      "stage": "Updraft",
+      "keys": ".....JGGG..J.....JGGGGGG.JGGGG..J..........JGGGGG...JGGG.........J.....JGGG......JGGG....JGGG............J......JGGGG..J.......J............."
+    },
+    {
+      "stage": "Breakwater",
+      "keys": ".......J.........J....JGGG..........JGGG..J......JGGG..JGGG.....J.J......J.......J..........JGGG..J.............................."
+    },
+    {
+      "stage": "Moonwell",
+      "keys": ".......JGGG......JGG...JGGG........JGGGGG......J........J.........J....JGGG........JGGGGG.JGGG....J...........J.......JGGGGGG.J.JG.....J..........."
+    },
+    {
+      "stage": "Glass",
+      "keys": ".....JGGG......J.........JGG..JGGGG......J.....JGGGGGGGGGGG..JGGG....J.........J.JG...JGGGG....J...........J........J.........JGGG.JGGGG.....JGGG...J........."
+    },
+    {
+      "stage": "Rain",
+      "keys": ".......J........J.......JGGG...JGGG....JGGG..JGGGGGGGGGGGGGGGGGGGGG.J......JGGG......J.........JGGG......JGGG......J.......JGGG.......JGGG.....JGGG...JGGG.........."
+    },
+    {
+      "stage": "Owl",
+      "keys": ".......J.......J......JGGGG.......JGGG..JGGGG........J.......J.JGG...JGG.....JGGG.....J.....J.........J.....JGGG....J.......JGGGG....JGGGGGGGGG..JGGGG............"
+    },
+    {
+      "stage": "Snow",
+      "keys": "......JGGG..JGGG..J.........JGGG.JGGG.....J.....JGGGGGGGGGGG.JGGG..J.......J.J....J.......J.........JGGG...........JGGGG..JGGGGG.....JGG....J.JG.....J...........JGGGGG.J............"
+    },
+    {
+      "stage": "Aurora",
+      "keys": "......JGGG.J.....JGGGGGGG...........J.........J.....J.....JGGGG..JGGG...JGGGGG.JGGGG........J.......JGGG.......J.........JGGG...JGGG...J........JGGG....J.....J.........JGGGG....JGGG.........."
+    },
+    {
+      "stage": "Squall",
+      "keys": ".......J........JGGGG......JGGGG...J........JGGG...JGGGGGGG.J.......JGGGGG............JGGG........JGGG......J.......J.............JGGGG..JGGG.J.JGG........JGGGG..JGGGG...........J......JGGG....JGGG....JGGGG........"
+    },
+    {
+      "stage": "Homeward",
+      "keys": ".......JGGG......J.JGG...J..........JGGGGG..J.....JGGGGGGGGGGGGGGG.JGGG..J.......JGGG.......JGGG....JGGG........JGGG...JGGG..JGGG..J...J.......J.......JGGG...JGGG........JGGG...JGGGGGG.J................"
+    }
+  ]
+}
